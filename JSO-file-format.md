@@ -22,4 +22,4 @@ The JSO file format is basically just Javascript that looks a bit like JSON.
 
 Files are usually given a `.jso` extension, but Jalosi loads them natively in any case. 
 
-Used by the `jtj` utility to convert JSO files to JSON.
+Used by the [jtj](https://github.com/gardhr/jtj) utility to convert JSO files to JSON.
